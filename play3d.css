@@ -1,0 +1,19 @@
+/* Room Tone 3D — additions on top of play.css */
+.rt3d { background: var(--bg); cursor: crosshair; }
+.rt3d #room.dragging { cursor: grabbing; }
+.rt3d #fx { pointer-events: none; }
+
+.xhair { position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; pointer-events: none; opacity: 0; transition: opacity .3s; }
+.xhair.show { opacity: .85; }
+.xhair { border: 1px solid var(--ink); border-radius: 50%; }
+.xhair::after { content: ""; position: absolute; left: 50%; top: 50%; width: 3px; height: 3px; margin: -1.5px 0 0 -1.5px; background: var(--ink); border-radius: 50%; }
+
+.lr3 i { max-width: 80px; }
+.lr span.b { border-style: dashed; }
+
+.ov .small.alt { margin-top: 8px; letter-spacing: .12em; }
+.ov .small.alt a { color: var(--ink-2); }
+.ov .small.alt a:hover { color: var(--ink); }
+
+/* the 3D room carries its own atmosphere; keep overlays a touch lighter so it shows through */
+.rt3d .ov { background: rgba(7, 9, 12, .74); }

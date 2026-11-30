@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Project — Room Tone 3D · Ran Chen</title>
+  <meta name="description" content="Final project for DSC 494: Room Tone rebuilt as a 3D room with spatial audio. Stand where the singer stood and record thirty seconds of silence — while your ears keep playing the song.">
+  <meta property="og:title" content="Room Tone 3D — Final Project · Ran Chen">
+  <meta property="og:description" content="A game about listening too hard, rebuilt as a room you stand in. Every sound comes from where it happens — including behind you.">
+  <meta property="og:image" content="https://cheesebk.github.io/ai-design-portfolio/assets/final/rt3d-card.webp">
+  <meta property="og:url" content="https://cheesebk.github.io/ai-design-portfolio/final-project.html">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="home" href="index.html">Ran Chen</a>
+    <ul>
+      <li><a href="cover.html">−0</a></li>
+      <li><a href="studio.html">Punk Radio</a></li>
+      <li><a href="final.html">Room Tone</a></li>
+      <li><a class="nav-final" href="final-project.html" aria-current="page">Final</a></li>
+    </ul>
+  </header>
+
+  <main class="wrap">
+    <section class="p-head" id="top">
+      <div class="kicker">Final project · DSC 494 · Refined from Project 03, Room Tone</div>
+      <h1>Room Tone 3D</h1>
+      <p class="sub">The same game about listening too hard — now a room you stand in. You hear what the vocal mic hears, and every sound comes from where it happens: left, right, in front, or behind you.</p>
+      <div class="cta-row">
+        <a class="play-cta" href="play3d.html"><span>Headphones on · drag to look · about 4 minutes</span><b>Play Room Tone 3D →</b></a>
+        <a class="text-link" href="#changed">What changed ↓</a>
+        <a class="text-link" href="play.html">Earlier 2D version</a>
+      </div>
+    </section>
+
+    <figure>
+      <a class="shot-link" href="play3d.html"><img src="assets/final/rt3d-phantoms.webp" alt="Room Tone 3D, stage 2: the live room drawn in thin blue-grey lines — piano on the left, the control-room window ahead with the console behind the glass. A dashed pink phantom microphone stands on empty floor, with pink dashed rings where a voice was heard." width="1600" height="1000"></a>
+      <figcaption><b>Stage 2, Phantoms.</b> A voice from the session plays where nobody stands. Click where you heard it and an outline appears — a microphone with no one at it.</figcaption>
+    </figure>
+
+    <dl class="facts">
+      <div><dt>Refines</dt><dd><a href="final.html">Room Tone</a> (Week 3 web game, theme: Hallucination)</dd></div>
+      <div><dt>Interaction</dt><dd>Drag to look around · click where you hear something</dd></div>
+      <div><dt>Sound</dt><dd>Spatial audio (HRTF) — all sounds synthesized in the browser</dd></div>
+      <div><dt>Built with</dt><dd>three.js (WebGL), Web Audio API</dd></div>
+      <div><dt>Runs on</dt><dd>Desktop and phone browsers · <a href="play.html">2D version</a> if WebGL is not available</dd></div>
+      <div><dt>Designer</dt><dd>Ran Chen — concept, sound, design · code with Claude</dd></div>
+    </dl>
+
+    <div class="decision"><span class="label">The idea, in one line</span><p>Focus is what makes you good at listening — and, held too long, what makes you hear things that are not there. In 3D, reaching for a sound means turning your whole body toward it.</p></div>
+
+    <!-- 01 CONCEPT -->
+    <section class="sec" id="concept">
+      <div class="sec-h"><span class="n">01</span><h2>Concept &amp; intended experience</h2></div>
+      <div class="body">
+        <p><strong>Why rebuild it in 3D.</strong> The Week 3 game showed the studio as a floor plan seen from above. That is how an engineer <em>draws</em> a session, not how they hear one. Looking at a map, the player stood outside the room. But the hallucination Room Tone is about happens inside your head, with sound all around it.</p>
+        <p><strong>You stand where the mic stands.</strong> The player is now placed just behind the vocal microphone, facing the control-room glass — the position the take is recorded from. What you hear is what the mic hears. Through the glass is the empty control room, warm and dim, the engineer's chair turned away.</p>
+        <p><strong>Turning becomes listening harder.</strong> With spatial audio, a sound can come from behind you. To find it you have to turn, and every turn is a small act of attention. In the last stage the song surrounds you, and the only way out is the same as before: stop reaching for it.</p>
+      </div>
+      <h3>The experience, stage by stage</h3>
+      <div class="tablewrap">
+        <table class="ev fb">
+          <thead><tr><th>Stage</th><th>What you do in the room</th><th>What it says</th></tr></thead>
+          <tbody>
+            <tr><td>Check</td><td>A tone on your left, one on your right, one behind you.</td><td>Where a sound comes from is the whole game.</td></tr>
+            <tr><td>01 Calibrate</td><td>A cymbal still settling, a chair creaking at your side, the air conditioning clicking off behind you, a music stand. You turn and find each one; it lights up blue.</td><td>Focus works. The room is real.</td></tr>
+            <tr><td>02 Phantoms</td><td>A voice from tonight's song, from a spot where no one stands. Click there and a pink outline of a microphone appears.</td><td>Your ears are filling the silence.</td></tr>
+            <tr><td>03 Feedback</td><td>Every click adds another outline and another layer of the song, from every side — vocal, piano, a drummer on an empty kit.</td><td>Trying harder makes it worse.</td></tr>
+            <tr><td>Ending</td><td>You hold still. The outlines fade, the view turns back to the glass, the REC light goes blue, and the clean take plays back.</td><td>Balance, not effort, is the exit.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 02 WHAT CHANGED -->
+    <section class="sec" id="changed">
+      <div class="sec-h"><span class="n">02</span><h2>What changed from Room Tone</h2></div>
+      <p>The rules stay exactly the same — the stages, the song, the clean-take meter, the hints — so the only thing that changes is where the player stands. That makes the two versions a direct comparison.</p>
+      <div class="changes">
+        <div class="ch"><span class="label">Point of view</span><h4>From the plan to the room</h4><p>The top-down drawing became a 3D room in the same line style — the plan lifted off the paper. Piano, drum kit, stands, chair and vent sit exactly where they were in the plan.</p></div>
+        <div class="ch"><span class="label">Sound</span><h4>Stereo became space</h4><p>In 2D each sound had a left–right pan and a low-pass for distance. Now each one is placed with an HRTF panner at its real height and position, and the listener turns with the camera. Sounds come from in front, behind and above.</p></div>
+        <div class="ch"><span class="label">Input</span><h4>Look, then listen</h4><p>Drag to turn your head; a click without dragging means “listening there”. The click is traced into the room and mapped back onto the original plan, so the same rules decide what counts as found.</p></div>
+        <div class="ch"><span class="label">Sound check</span><h4>Left, right — and behind</h4><p>The talkback check now adds a third tone behind you, and says honestly that behind is the hardest to place on headphones.</p></div>
+        <div class="ch"><span class="label">The room</span><h4>A control room behind the glass</h4><p>Through the window: a console, monitors, a rack, an empty chair — echoing my Punk Radio control room. A REC light above the glass blinks, slows down if you keep clicking, and turns blue on the clean take.</p></div>
+        <div class="ch"><span class="label">Access</span><h4>No sound, no WebGL, no mouse</h4><p>With sound off, sounds outside the view are marked at the screen edge. Arrow keys or W A S D turn, Enter listens at a crosshair. Without WebGL, the page offers the 2D version.</p></div>
+      </div>
+
+      <h3>Before and after</h3>
+      <div class="compare">
+        <figure><img src="assets/game/process/w3-stage3.webp" alt="2D version, stage 3: a top-down plan crowded with dashed pink phantom microphones." width="1200" height="750" loading="lazy"><figcaption><b>2D · Stage 3.</b> The room as a map. You watch the phantoms from above.</figcaption></figure>
+        <figure><img src="assets/final/rt3d-feedback.webp" alt="3D version, stage 3: dashed pink phantom microphones standing between the piano and the control-room window, with pink rings around them." width="1600" height="1000" loading="lazy"><figcaption><b>3D · Stage 3.</b> The phantoms stand in the room with you, and more are behind you.</figcaption></figure>
+        <figure><img src="assets/game/process/w3-check.webp" alt="2D sound check with left and right indicators." width="1200" height="750" loading="lazy"><figcaption><b>2D · Sound check.</b> Left, then right.</figcaption></figure>
+        <figure><img src="assets/final/rt3d-check.webp" alt="3D sound check with left, behind and right indicators." width="1600" height="1000" loading="lazy"><figcaption><b>3D · Sound check.</b> Left, right, then behind.</figcaption></figure>
+        <figure><img src="assets/game/process/w3-ending.webp" alt="2D ending card with the player's stats." width="1200" height="750" loading="lazy"><figcaption><b>2D · Ending.</b> The plan fades behind the credits.</figcaption></figure>
+        <figure><img src="assets/final/rt3d-ending.webp" alt="3D ending: the view has turned back to the control-room glass; a blue REC light and a playback waveform of the clean take." width="1600" height="1000" loading="lazy"><figcaption><b>3D · Ending.</b> The view turns back to the glass, the REC light goes blue, the take plays back.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 03 PROCESS -->
+    <section class="sec" id="process">
+      <div class="sec-h"><span class="n">03</span><h2>Process: experiments &amp; revisions</h2></div>
+      <p>Each problem below showed up in test runs of the 3D build, and each fix is in the version you can play.</p>
+      <div class="changes">
+        <div class="ch"><span class="label">Revision 1 · framing</span><h4>Where to stand</h4><p>The first listening spot was close to the mic, and the piano filled the left half of the view. The player moved one step back: now the glass is in the centre, the piano and kit frame it, and the vent is behind you.</p></div>
+        <div class="ch"><span class="label">Revision 2 · rings</span><h4>Near sounds filled the screen</h4><p>Rings were the same size at every distance. When the air conditioning — about a metre behind your head — clicked off, its ring covered the whole view. Rings now scale with distance.</p></div>
+        <div class="ch"><span class="label">Revision 3 · phantoms</span><h4>A voice lasts five seconds</h4><p>In 3D a phantom could sing from directly behind you, and turning took longer than the voice lasted. The first two phantoms now appear within your view; the third can be anywhere, once you know what you are listening for.</p></div>
+        <div class="ch"><span class="label">Revision 4 · hit test</span><h4>Far things are small</h4><p>In perspective, a cymbal across the room is a few pixels wide. A click now counts if it lands near the source on the plan <em>or</em> if you are pointing at it — an angle test along the click's ray.</p></div>
+        <div class="ch"><span class="label">Revision 5 · front and back</span><h4>Generic HRTF has limits</h4><p>Browser HRTF is not fitted to anyone's ears, and front/back confusion is common. Instead of hiding it, the sound check names it, and after three missed tries the game suggests turning around.</p></div>
+        <div class="ch muted"><span class="label">Considered, not adopted</span><h4>Walking around the room</h4><p>The player stays in one place. Walking would add a second skill, and the game is about one thing: listening from one spot. Moving your head is enough.</p></div>
+      </div>
+      <h3>The four stages in 3D</h3>
+      <div class="compare">
+        <figure><img src="assets/final/rt3d-calibrate.webp" alt="Stage 1: the ride cymbal lights up blue with expanding rings." width="1600" height="1000" loading="lazy"><figcaption><b>01 Calibrate.</b> The ride cymbal, found — real sources answer in blue.</figcaption></figure>
+        <figure><img src="assets/final/rt3d-behind.webp" alt="Stage 1: looking up and behind at the air-conditioning vent, which lights up blue." width="1600" height="1000" loading="lazy"><figcaption><b>Behind you.</b> The air conditioning, high on the back wall.</figcaption></figure>
+        <figure><img src="assets/final/rt3d-feedback-behind.webp" alt="Stage 3: turned toward the back of the room, more pink phantom outlines by the wall." width="1600" height="1000" loading="lazy"><figcaption><b>03 Feedback, turned around.</b> The song is behind you too.</figcaption></figure>
+        <figure><img src="assets/final/rt3d-title.webp" alt="Title screen over the room, seen from a high corner." width="1600" height="1000" loading="lazy"><figcaption><b>Opening.</b> The room from a corner; when you start, the camera comes down to the mic.</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 04 REFLECTION -->
+    <section class="sec" id="reflection">
+      <div class="sec-h"><span class="n">04</span><h2>Reflection</h2></div>
+      <div class="body">
+        <p><strong>What worked.</strong> Keeping the rules identical made the effect of the change clear. The concept did not need new text: once sounds can come from behind, “listening harder” turns into a physical action — you turn toward something that is not there. The ending also became stronger: the view turning back to the glass reads as the engineer coming back to the job.</p>
+        <p><strong>What is limited.</strong> Spatial audio depends on headphones; on phone speakers the room collapses back to roughly stereo. Generic HRTF makes front and back easy to confuse, so the screen still has to help. The 3D build is heavier than the 2D one and needs WebGL, which is why the 2D version stays online as a fallback.</p>
+        <p><strong>What I would do next.</strong> Record real sources at Fusion Studio — the actual room tone, a real chair, a real ride cymbal — and place those recordings in the 3D room instead of synthesized sounds. That would also let me compare a recorded room with a simulated one, which is a question I care about as an engineer.</p>
+      </div>
+    </section>
+
+    <!-- 05 AI -->
+    <section class="sec" id="ai">
+      <div class="sec-h"><span class="n">05</span><h2>AI tools &amp; my decisions</h2></div>
+      <div class="split">
+        <div><span class="label">AI assistance · Claude</span>
+          <ul>
+            <li>Suggested the 3D direction and a scope that fit the deadline: keep the rules, change the point of view.</li>
+            <li>Wrote the three.js scene and the spatial-audio code, and moved the Week 3 game logic into it.</li>
+            <li>Ran automated playthroughs in a headless browser on desktop and phone sizes, found the problems listed under Process, and fixed them.</li>
+            <li>Captured the screenshots on this page and drafted this page's text.</li>
+          </ul>
+        </div>
+        <div><span class="label">My decisions</span>
+          <ul>
+            <li>The concept, the theme reading and every sound — the room, the four sources, tonight's song — from my Week 1–3 work.</li>
+            <li>Refining Room Tone into an immersive 3D interactive piece for the final project instead of starting something new. Spatial sound is where my engineering work is heading — my capstone this semester includes Dolby Atmos mixes — so a game about listening belonged in three dimensions.</li>
+            <li>Keeping balance, not effort, as the only way out. In the studio a clean take is a take in balance, and I see that as an attitude to work and life, not only to recording.</li>
+            <li>Reviewing the 3D build and this page, and approving what was published.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="refnote">External assets: <a href="https://threejs.org/">three.js</a> (MIT licence) for WebGL rendering; Big Shoulders Display and IBM Plex fonts (SIL Open Font License). No AI-generated images or audio — every image on this page is a screenshot of the game, and every sound is synthesized in the browser with Web Audio. Source: <code>src/room-tone-3d.js</code> in this site's repository.</p>
+    </section>
+
+    <nav class="next" aria-label="Project navigation">
+      <a class="back" href="index.html">← All projects</a>
+      <a class="big" href="play3d.html">Play Room Tone 3D →</a>
+    </nav>
+  </main>
+
+  <footer class="wrap site">
+    <span>Ran Chen · DSC 494 · Fall 2026</span>
+    <a href="mailto:chenran0109@gmail.com">chenran0109@gmail.com</a>
+  </footer>
+</body>
+</html>
