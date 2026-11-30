@@ -214,3 +214,32 @@ blockquote.reflect {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* ---------- final project (Dec 2026) ---------- */
+.nav-final { display: inline-flex; align-items: center; gap: 8px; }
+.nav-final::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--hot); box-shadow: 0 0 8px var(--hot); }
+@media (max-width: 560px) {
+  .nav { flex-wrap: wrap; row-gap: 14px; }
+  .nav ul { flex-wrap: wrap; row-gap: 10px; }
+}
+.feature { padding-top: clamp(40px, 6vw, 72px); }
+.feat { display: grid; grid-template-columns: 1fr; gap: 0; text-decoration: none; border: 1px solid var(--line-2); background: var(--bg-2); transition: border-color .3s; }
+.feat:hover { border-color: var(--accent); }
+@media (min-width: 900px) { .feat { grid-template-columns: 1.55fr 1fr; } }
+.feat .thumb { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: var(--bg); }
+.feat .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.feat:hover .thumb img { transform: scale(1.025); }
+.feat .txt { padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+.feat .kicker { color: var(--hot); display: inline-flex; align-items: center; gap: 10px; }
+.feat .kicker::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--hot); box-shadow: 0 0 10px var(--hot); animation: feat-blink 1.6s steps(2, jump-none) infinite; }
+@keyframes feat-blink { 0% { opacity: 1; } 100% { opacity: .15; } }
+.feat h2 { font: 700 clamp(44px, 5.6vw, 76px)/.9 var(--display); text-transform: uppercase; margin: 0; }
+.feat p { margin: 0; color: var(--ink-2); max-width: 42ch; }
+.feat .go { display: flex; flex-wrap: wrap; gap: 8px 22px; font: 500 12px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin-top: 6px; }
+.feat .go span:last-child { color: var(--muted); }
+.card .num { display: block; margin-bottom: 10px; font: 500 11px/1 var(--mono); letter-spacing: .18em; color: var(--muted); text-transform: uppercase; }
+.card .num b { color: var(--accent); font-weight: 500; margin-right: 8px; }
+.update-note { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 26px 0 0; padding: 14px 18px; border: 1px solid var(--line-2); border-left: 2px solid var(--hot); max-width: 760px; text-decoration: none; }
+.update-note .label { color: var(--hot); }
+.update-note span:last-child { color: var(--ink); }
+.update-note:hover { border-color: var(--hot); }
